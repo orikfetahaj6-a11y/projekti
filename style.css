@@ -1,0 +1,205 @@
+#Fotoja img{
+    border-radius: 10px;
+    margin-left: 650px;
+    margin-top: 40px;
+}
+
+.news-card {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 25px;
+    background: linear-gradient(135deg, #ffffff, #f1f3f5);
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: transform 0.3s ease;
+}
+
+.news-card:hover {
+    transform: translateY(-5px);
+}
+
+.news-card h2 {
+    font-size: 26px;
+    margin-bottom: 15px;
+    color: #0d6efd;
+    text-align: center;
+}
+
+.news-card p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #333;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+#Peja img{
+    border-radius: 10px;
+    margin-left: 150px;
+    margin-top: 40px;
+   margin-right: 20px;
+
+}
+
+#Peja {
+    position: relative;
+    top: -800px; 
+}
+
+.Kb {
+    max-width: 400px;
+    margin-left: 100px;
+    margin-top: -800px;
+    padding: 25px;
+    background: linear-gradient(135deg, #ffffff, #f1f3f5);
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: transform 0.3s ease;
+}
+
+.Kb:hover {
+    transform: translateY(-5px);
+}
+
+h2 {
+    color: #0d6efd;
+}
+
+#Ballondor img{
+    border-radius: 10px;
+}
+
+#Ballondor{
+    position: relative;
+    margin-left: 150px;
+    transition: transform 0.3s ease;
+}
+
+.Ballondor {
+    max-width: 400px;
+    margin-left: 100px;
+    padding: 25px;
+    background: linear-gradient(135deg, #ffffff, #f1f3f5);
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: transform 0.3s ease;
+}
+
+.Ballondor:hover {
+    transform: translateY(-5px);
+}
+
+#Bayern img{
+    border-radius: 10px;
+}
+
+#Bayern {
+    max-width: 400px;
+    margin-top: -700px;
+    margin-left: 1500px;
+    background: linear-gradient(135deg, #ffffff, #f1f3f5);
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: transform 0.3s ease;
+}
+
+.Bayern {
+    max-width: 400px;
+    margin-left: 1450px;
+    padding: 25px;
+    background: linear-gradient(135deg, #ffffff, #f1f3f5);
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: transform 0.3s ease;
+}
+
+.Bayern:hover {
+    transform: translateY(-5px);
+}
+
+#Koma {
+    max-width: 400px;
+    margin-top: -5px;
+    margin-left: 1500px;
+    background: linear-gradient(135deg, #ffffff, #f1f3f5);
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: transform 0.3s ease;
+}
+
+.Koma {
+    max-width: 400px;
+    margin-left: 1450px;
+    padding: 25px;
+    background: linear-gradient(135deg, #ffffff, #f1f3f5);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: transform 0.3s ease;
+}
+
+.Koma:hover {
+    transform: translateY(-5px);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+}
+
+body {
+  background: #f9f9fb;
+}
+
+.hero {
+  padding: 60px 80px;
+}
+
+
+.top-text h1 {
+  font-size: 32px;
+  line-height: 1.4;
+  color: #111;
+  margin-bottom: 60px;
+  margin-right: 300px;
+}
+
+/* Stats Section */
+.stats {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.stat {
+  max-width: 280px;
+}
+
+.stat h2 {
+  font-size: 48px;
+  color: #2b80b1;
+  margin-bottom: 10px;
+}
+
+.stat p {
+    max-width: 400px;
+    padding: 25px;
+    background: linear-gradient(135deg, #ffffff, #f1f3f5);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: transform 0.3s ease;
+}
+
+
+.divider {
+  width: 1px;
+  height: 80px;
+  background: #ddd;
+}
